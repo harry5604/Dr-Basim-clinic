@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr Basim Dental Clinic — Luxury Dental Care</title>
+<meta name="description" content="Dr Basim Dental Clinic — five-star, white-glove dental care. Cosmetic dentistry, implants, orthodontics and full smile design in a private, premium setting.">
+
+<!-- Favicon: gold faceted tooth, inline SVG -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 28,10 24,30 8,30 4,10' fill='%23C9A769'/%3E%3C/svg%3E">
+
+<!-- Google Fonts: Playfair Display (display serif) + Inter (body sans) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome (icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Stylesheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <svg class="preloader__gem" viewBox="0 0 100 100" width="84" height="84">
+      <polygon class="gem-facet gem-facet--1" points="50,6 86,32 72,94 28,94 14,32"></polygon>
+      <polyline class="gem-line" points="50,6 14,32 28,94"></polyline>
+      <polyline class="gem-line" points="50,6 86,32 72,94"></polyline>
+      <polyline class="gem-line" points="14,32 86,32"></polyline>
+      <polyline class="gem-line" points="50,6 50,40"></polyline>
+      <polyline class="gem-line" points="28,94 50,40 72,94"></polyline>
+    </svg>
+    <div class="preloader__word">
+      <span>DR&nbsp;BASIM</span>
+    </div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="navbar__logo" data-cursor="hover">
+      <i class="fa-solid fa-tooth"></i>
+      <span class="navbar__logo-text">
+        <strong>Dr&nbsp;Basim</strong>
+        <small>DENTAL&nbsp;CLINIC</small>
+      </span>
+    </a>
+
+    <nav class="navbar__links" id="navLinks">
+      <a href="#home" class="nav-link" data-cursor="hover">Home</a>
+      <a href="#about" class="nav-link" data-cursor="hover">The Doctor</a>
+      <a href="#services" class="nav-link" data-cursor="hover">Services</a>
+      <a href="#why-us" class="nav-link" data-cursor="hover">Why Us</a>
+      <a href="#gallery" class="nav-link" data-cursor="hover">Gallery</a>
+      <a href="#testimonials" class="nav-link" data-cursor="hover">Testimonials</a>
+      <a href="#contact" class="nav-link" data-cursor="hover">Contact</a>
+    </nav>
+
+    <button class="btn btn--gold btn--small js-open-booking" data-cursor="hover">
+      <span>Book Appointment</span>
+    </button>
+
+    <button class="navbar__toggle" id="navToggle" aria-label="Open menu" data-cursor="hover">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__bg-gradient"></div>
+    <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+    <div class="hero__particles" id="heroParticles" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="eyebrow hero__eyebrow" data-reveal>Private Dental Atelier — Rawalpindi</p>
+      <h1 class="hero__title" data-reveal>
+        Dentistry,<br>
+        <em>Refined&nbsp;to&nbsp;a&nbsp;Craft.</em>
+      </h1>
+      <p class="hero__subtitle" data-reveal>
+        Dr Basim Dental Clinic blends precision medicine with the calm of a five-star
+        retreat — for smiles that are designed, not just treated.
+      </p>
+      <div class="hero__actions" data-reveal>
+        <button class="btn btn--gold js-open-booking" data-cursor="hover">
+          <span>Book Appointment</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <a href="#services" class="btn btn--ghost" data-cursor="hover">
+          <span>Explore Services</span>
+        </a>
+      </div>
+
+      <div class="hero__trust" data-reveal>
+        <div class="hero__trust-item">
+          <strong>18+</strong><span>Years of Practice</span>
+        </div>
+        <div class="hero__trust-divider"></div>
+        <div class="hero__trust-item">
+          <strong>12,000+</strong><span>Smiles Restored</span>
+        </div>
+        <div class="hero__trust-divider"></div>
+        <div class="hero__trust-item">
+          <strong>4.9★</strong><span>Patient Rating</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll-cue" data-cursor="hover" aria-label="Scroll to next section">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT THE DOCTOR ============ -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__media" data-reveal="left">
+        <div class="about__frame">
+          <img src="https://placehold.co/760x920/0E1A2E/C9A769?text=Dr.+Basim+%E2%80%94+Portrait+Photo" alt="Portrait of Dr Basim" loading="lazy">
+          <div class="about__frame-corner about__frame-corner--tl"></div>
+          <div class="about__frame-corner about__frame-corner--br"></div>
+        </div>
+        <div class="about__badge">
+          <i class="fa-solid fa-award"></i>
+          <div>
+            <strong>Top Rated</strong>
+            <small>Cosmetic Dentistry — 2025</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__content" data-reveal="right">
+        <p class="eyebrow">The Doctor</p>
+        <h2 class="section-title">Meet&nbsp;Dr.&nbsp;Basim</h2>
+        <p class="about__lede">
+          A clinician's precision, an artist's eye. Dr. Basim has spent nearly two decades
+          perfecting the science of restorative and cosmetic dentistry — treating every case
+          as a singular piece of facial design rather than a routine procedure.
+        </p>
+        <p class="about__body">
+          Trained in advanced prosthodontics and digital smile design, Dr. Basim leads a
+          boutique practice built around unhurried consultations, painless techniques, and
+          materials sourced from the same labs trusted by leading clinics in Europe and the
+          Gulf. Every treatment plan is tailored, documented, and reviewed personally.
+        </p>
+
+        <ul class="about__credentials">
+          <li><i class="fa-solid fa-graduation-cap"></i> BDS, RIHS — Rawalpindi</li>
+          <li><i class="fa-solid fa-tooth"></i> MDS, Prosthodontics &amp; Implantology</li>
+          <li><i class="fa-solid fa-star"></i> Fellow, International Academy of Cosmetic Dentistry</li>
+          <li><i class="fa-solid fa-shield-heart"></i> Member, Pakistan Dental Association</li>
+        </ul>
+
+        <a href="#contact" class="link-underline" data-cursor="hover">
+          Read Dr. Basim's full credentials <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow eyebrow--light">Our Services</p>
+        <h2 class="section-title section-title--light">Care, Curated to Every Smile</h2>
+        <p class="section-sub">
+          From a single polish to a full mouth reconstruction — each service is delivered
+          with the same quiet attention to detail.
+        </p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="tilt-card" data-reveal data-tilt>
+          <div class="tilt-card__glow"></div>
+          <div class="tilt-card__icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Teeth Whitening</h3>
+          <p>Studio-grade laser whitening that lifts years of staining in a single, comfortable session.</p>
+          <span class="tilt-card__tag">Cosmetic</span>
+        </article>
+
+        <article class="tilt-card" data-reveal data-tilt>
+          <div class="tilt-card__glow"></div>
+          <div class="tilt-card__icon"><i class="fa-solid fa-tooth"></i></div>
+          <h3>Dental Implants</h3>
+          <p>Precision-placed titanium implants restored with porcelain crowns that look — and feel — natural.</p>
+          <span class="tilt-card__tag">Restorative</span>
+        </article>
+
+        <article class="tilt-card" data-reveal data-tilt>
+          <div class="tilt-card__glow"></div>
+          <div class="tilt-card__icon"><i class="fa-solid fa-water"></i></div>
+          <h3>Root Canal Therapy</h3>
+          <p>Microscope-guided endodontics for a virtually painless procedure and a saved natural tooth.</p>
+          <span class="tilt-card__tag">Endodontics</span>
+        </article>
+
+        <article class="tilt-card" data-reveal data-tilt>
+          <div class="tilt-card__glow"></div>
+          <div class="tilt-card__icon"><i class="fa-solid fa-grip-lines"></i></div>
+          <h3>Braces &amp; Aligners</h3>
+          <p>Traditional braces and discreet clear aligners, planned digitally before treatment begins.</p>
+          <span class="tilt-card__tag">Orthodontics</span>
+        </article>
+
+        <article class="tilt-card" data-reveal data-tilt>
+          <div class="tilt-card__glow"></div>
+          <div class="tilt-card__icon"><i class="fa-solid fa-spa"></i></div>
+          <h3>Deep Cleaning</h3>
+          <p>Gentle, thorough scaling and polishing that protects your gums as much as your enamel.</p>
+          <span class="tilt-card__tag">Preventive</span>
+        </article>
+
+        <article class="tilt-card" data-reveal data-tilt>
+          <div class="tilt-card__glow"></div>
+          <div class="tilt-card__icon"><i class="fa-solid fa-gem"></i></div>
+          <h3>Smile Design</h3>
+          <p>Veneers and full smile makeovers, mapped digitally to your face before a single tooth is touched.</p>
+          <span class="tilt-card__tag">Cosmetic</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="stats" id="why-us">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Why Choose Us</p>
+        <h2 class="section-title">A Practice Built on Trust</h2>
+      </div>
+
+      <div class="stats__grid">
+        <div class="stat" data-reveal>
+          <span class="stat__number" data-count-to="18">0</span>
+          <span class="stat__suffix">+</span>
+          <p>Years of Practice</p>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__number" data-count-to="12000">0</span>
+          <span class="stat__suffix">+</span>
+          <p>Patients Treated</p>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__number" data-count-to="98">0</span>
+          <span class="stat__suffix">%</span>
+          <p>Success Rate</p>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat__number" data-count-to="25">0</span>
+          <span class="stat__suffix">+</span>
+          <p>Awards &amp; Recognitions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY / BEFORE-AFTER ============ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow eyebrow--light">Transformations</p>
+        <h2 class="section-title section-title--light">Before &amp; After</h2>
+        <p class="section-sub">A glimpse of real treatment outcomes. Hover to look closer.</p>
+      </div>
+
+      <div class="gallery__grid">
+        <figure class="gallery__item" data-reveal data-lightbox>
+          <img src="https://placehold.co/700x700/16213A/C9A769?text=Before" alt="Before treatment photo 1" loading="lazy">
+          <img src="https://placehold.co/700x700/0E1A2E/E8D5A8?text=After" alt="After treatment photo 1" loading="lazy">
+          <figcaption>Veneers &amp; Whitening</figcaption>
+        </figure>
+        <figure class="gallery__item" data-reveal data-lightbox>
+          <img src="https://placehold.co/700x700/16213A/C9A769?text=Before" alt="Before treatment photo 2" loading="lazy">
+          <img src="https://placehold.co/700x700/0E1A2E/E8D5A8?text=After" alt="After treatment photo 2" loading="lazy">
+          <figcaption>Full Smile Design</figcaption>
+        </figure>
+        <figure class="gallery__item" data-reveal data-lightbox>
+          <img src="https://placehold.co/700x700/16213A/C9A769?text=Before" alt="Before treatment photo 3" loading="lazy">
+          <img src="https://placehold.co/700x700/0E1A2E/E8D5A8?text=After" alt="After treatment photo 3" loading="lazy">
+          <figcaption>Implant Restoration</figcaption>
+        </figure>
+        <figure class="gallery__item" data-reveal data-lightbox>
+          <img src="https://placehold.co/700x700/16213A/C9A769?text=Before" alt="Before treatment photo 4" loading="lazy">
+          <img src="https://placehold.co/700x700/0E1A2E/E8D5A8?text=After" alt="After treatment photo 4" loading="lazy">
+          <figcaption>Orthodontic Alignment</figcaption>
+        </figure>
+        <figure class="gallery__item" data-reveal data-lightbox>
+          <img src="https://placehold.co/700x700/16213A/C9A769?text=Before" alt="Before treatment photo 5" loading="lazy">
+          <img src="https://placehold.co/700x700/0E1A2E/E8D5A8?text=After" alt="After treatment photo 5" loading="lazy">
+          <figcaption>Gum Contouring</figcaption>
+        </figure>
+        <figure class="gallery__item" data-reveal data-lightbox>
+          <img src="https://placehold.co/700x700/16213A/C9A769?text=Before" alt="Before treatment photo 6" loading="lazy">
+          <img src="https://placehold.co/700x700/0E1A2E/E8D5A8?text=After" alt="After treatment photo 6" loading="lazy">
+          <figcaption>Crown &amp; Bridge Work</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Patient Stories</p>
+        <h2 class="section-title">Words From Our Patients</h2>
+      </div>
+
+      <div class="testi" data-reveal>
+        <button class="testi__arrow testi__arrow--prev" id="testiPrev" aria-label="Previous testimonial" data-cursor="hover">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="testi__viewport" id="testiViewport">
+          <div class="testi__track" id="testiTrack">
+
+            <article class="testi__card">
+              <i class="fa-solid fa-quote-left testi__quote-icon"></i>
+              <p>I was terrified of dental work my whole life. Dr. Basim's clinic changed that completely — the calm of the place alone is half the treatment. My implant felt effortless.</p>
+              <div class="testi__author">
+                <img src="https://placehold.co/96x96/0E1A2E/C9A769?text=A.K." alt="Portrait of patient Ayesha K.">
+                <div>
+                  <strong>Ayesha K.</strong>
+                  <span>Dental Implant Patient</span>
+                </div>
+                <div class="testi__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              </div>
+            </article>
+
+            <article class="testi__card">
+              <i class="fa-solid fa-quote-left testi__quote-icon"></i>
+              <p>The smile design consultation showed me exactly how my veneers would look before we started. Genuinely the most premium, detail-obsessed clinic I've visited — anywhere.</p>
+              <div class="testi__author">
+                <img src="https://placehold.co/96x96/0E1A2E/C9A769?text=O.R." alt="Portrait of patient Omar R.">
+                <div>
+                  <strong>Omar R.</strong>
+                  <span>Smile Design Patient</span>
+                </div>
+                <div class="testi__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              </div>
+            </article>
+
+            <article class="testi__card">
+              <i class="fa-solid fa-quote-left testi__quote-icon"></i>
+              <p>My daughter's braces journey was made so easy to follow with the digital planning. The staff treats you like family, but the equipment feels like a private hospital.</p>
+              <div class="testi__author">
+                <img src="https://placehold.co/96x96/0E1A2E/C9A769?text=S.F." alt="Portrait of patient Sana F.">
+                <div>
+                  <strong>Sana F.</strong>
+                  <span>Orthodontics, Parent</span>
+                </div>
+                <div class="testi__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              </div>
+            </article>
+
+            <article class="testi__card">
+              <i class="fa-solid fa-quote-left testi__quote-icon"></i>
+              <p>I flew in from Lahore specifically for the root canal therapy after hearing about the microscope-guided technique. Zero pain, zero anxiety. Worth every mile.</p>
+              <div class="testi__author">
+                <img src="https://placehold.co/96x96/0E1A2E/C9A769?text=H.M." alt="Portrait of patient Hamza M.">
+                <div>
+                  <strong>Hamza M.</strong>
+                  <span>Root Canal Patient</span>
+                </div>
+                <div class="testi__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <button class="testi__arrow testi__arrow--next" id="testiNext" aria-label="Next testimonial" data-cursor="hover">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="testi__dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- ============ APPOINTMENT BOOKING ============ -->
+  <section class="booking" id="booking">
+    <div class="container booking__grid">
+      <div class="booking__info" data-reveal="left">
+        <p class="eyebrow eyebrow--light">Book a Visit</p>
+        <h2 class="section-title section-title--light">Reserve Your Appointment</h2>
+        <p class="section-sub section-sub--light">
+          Tell us a little about what you need. Our patient care team will confirm your
+          slot within a few hours and walk you through what to expect.
+        </p>
+
+        <ul class="booking__points">
+          <li><i class="fa-solid fa-circle-check"></i> Same-week appointments available</li>
+          <li><i class="fa-solid fa-circle-check"></i> Free first consultation &amp; digital scan</li>
+          <li><i class="fa-solid fa-circle-check"></i> Flexible evening &amp; weekend slots</li>
+        </ul>
+
+        <div class="booking__direct">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <small>Prefer to call?</small>
+            <strong>+92&nbsp;300&nbsp;1234567</strong>
+          </div>
+        </div>
+      </div>
+
+      <form class="booking__form glass-panel" id="bookingForm" data-reveal="right" novalidate>
+        <h3>Appointment Details</h3>
+
+        <div class="field">
+          <input type="text" id="bf-name" placeholder=" " required>
+          <label for="bf-name">Full Name</label>
+        </div>
+
+        <div class="field">
+          <input type="tel" id="bf-phone" placeholder=" " required>
+          <label for="bf-phone">Phone Number</label>
+        </div>
+
+        <div class="field">
+          <select id="bf-service" required>
+            <option value="" disabled selected hidden> </option>
+            <option>Teeth Whitening</option>
+            <option>Dental Implants</option>
+            <option>Root Canal Therapy</option>
+            <option>Braces &amp; Aligners</option>
+            <option>Deep Cleaning</option>
+            <option>Smile Design</option>
+            <option>General Consultation</option>
+          </select>
+          <label for="bf-service">Service</label>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <input type="date" id="bf-date" placeholder=" " required>
+            <label for="bf-date">Preferred Date</label>
+          </div>
+          <div class="field">
+            <input type="time" id="bf-time" placeholder=" " required>
+            <label for="bf-time">Preferred Time</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn--gold btn--block" data-cursor="hover">
+          <span>Confirm Appointment</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <p class="booking__disclaimer">This is a visual preview only — no appointment data is sent yet.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION / CONTACT ============ -->
+  <section class="location" id="contact">
+    <div class="container location__grid">
+      <div class="location__map" data-reveal="left">
+        <iframe
+          src="https://www.google.com/maps?q=Rawalpindi%20Punjab%20Pakistan&output=embed"
+          title="Map showing the location of Dr Basim Dental Clinic in Rawalpindi"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div class="location__map-tag">
+          <i class="fa-solid fa-location-dot"></i> Dr Basim Dental Clinic
+        </div>
+      </div>
+
+      <div class="location__info" data-reveal="right">
+        <p class="eyebrow">Visit the Clinic</p>
+        <h2 class="section-title">Find &amp; Reach Us</h2>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <strong>Address</strong>
+            <p>12 Mall Road, Saddar, Rawalpindi, Punjab, Pakistan</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <strong>Phone</strong>
+            <p>+92 300 1234567</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <p>care@drbasimdental.example</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <strong>Hours</strong>
+            <p>Mon – Sat, 10:00 AM – 8:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="#home" class="navbar__logo" data-cursor="hover">
+        <i class="fa-solid fa-tooth"></i>
+        <span class="navbar__logo-text">
+          <strong>Dr&nbsp;Basim</strong>
+          <small>DENTAL&nbsp;CLINIC</small>
+        </span>
+      </a>
+      <p>A private dental atelier in Rawalpindi, dedicated to precise medicine and quietly luxurious care.</p>
+      <div class="footer__socials">
+        <a href="#" aria-label="Facebook" data-cursor="hover"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram" data-cursor="hover"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn" data-cursor="hover"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="WhatsApp" data-cursor="hover"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Explore</h4>
+      <a href="#about">The Doctor</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Testimonials</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Clinic</h4>
+      <a href="#booking">Book Appointment</a>
+      <a href="#contact">Location</a>
+      <a href="#why-us">Why Choose Us</a>
+    </div>
+
+    <div class="footer__newsletter">
+      <h4>Stay in the Loop</h4>
+      <p>Smile-care tips and clinic updates, once a month — no spam.</p>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Your email address">
+        <button type="submit" aria-label="Subscribe" data-cursor="hover"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>© 2026 Dr Basim Dental Clinic. All rights reserved.</p>
+    <p>Crafted with care — frontend preview, no backend connected.</p>
+  </div>
+</footer>
+
+<!-- ============ BOOKING MODAL ============ -->
+<div class="modal-overlay" id="bookingModalOverlay">
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" id="modalClose" aria-label="Close" data-cursor="hover"><i class="fa-solid fa-xmark"></i></button>
+
+    <div class="modal__view modal__view--form" id="modalFormView">
+      <p class="eyebrow">Quick Booking</p>
+      <h3 id="modalTitle">Request an Appointment</h3>
+
+      <form id="modalForm" novalidate>
+        <div class="field">
+          <input type="text" id="mf-name" placeholder=" " required>
+          <label for="mf-name">Full Name</label>
+        </div>
+        <div class="field">
+          <input type="tel" id="mf-phone" placeholder=" " required>
+          <label for="mf-phone">Phone Number</label>
+        </div>
+        <div class="field">
+          <select id="mf-service" required>
+            <option value="" disabled selected hidden> </option>
+            <option>Teeth Whitening</option>
+            <option>Dental Implants</option>
+            <option>Root Canal Therapy</option>
+            <option>Braces &amp; Aligners</option>
+            <option>Deep Cleaning</option>
+            <option>Smile Design</option>
+            <option>General Consultation</option>
+          </select>
+          <label for="mf-service">Service</label>
+        </div>
+        <div class="field">
+          <input type="date" id="mf-date" placeholder=" " required>
+          <label for="mf-date">Preferred Date</label>
+        </div>
+        <button type="submit" class="btn btn--gold btn--block" data-cursor="hover">
+          <span>Request Appointment</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="modal__view modal__view--success" id="modalSuccessView">
+      <div class="modal__success-icon">
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30"/><polyline points="19,33 28,42 46,22"/></svg>
+      </div>
+      <h3>Request Received</h3>
+      <p>Thank you — our patient care team will call you shortly to confirm your slot. (Preview only: no data was actually sent.)</p>
+      <button class="btn btn--ghost-dark" id="modalDoneBtn" data-cursor="hover"><span>Done</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TOAST (for inline section form) ============ -->
+<div class="toast" id="toast">
+  <i class="fa-solid fa-circle-check"></i>
+  <span>Appointment request captured — this is a frontend preview only.</span>
+</div>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
